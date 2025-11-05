@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "agent": "email-labeler",
+  "graphs": {
+    "email_labeler": {
+      "path": "graph.py:build_graph",
+      "description": "Email labeling StateGraph with rule-based and ML classification"
+    }
+  },
+  "env": {
+    "python_version": "3.10"
+  },
+  "dependencies": [
+    "."
+  ]
+}
